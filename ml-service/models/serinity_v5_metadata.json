@@ -1,0 +1,338 @@
+{
+  "model_name": "serinity_v5",
+  "selected_model": "baseline_with_trend",
+  "selected_parameters": {
+    "trend_weight": 0.3
+  },
+  "selected_feature_set": "baseline_with_trend",
+  "feature_names": [
+    "avg_mood_this_week",
+    "weekly_trend"
+  ],
+  "dataset_path": "/home/gl3diator/Documents/Mood-ml-model/datasets/v2/serinity_mood_ml_flat_dataset_v2.csv",
+  "dataset_hash": "3f71db63bd33f95e5f68b1d37c809b56da24bc32436633c8ca6ac4f5ee9ae3ac",
+  "train_evaluation_date": "2026-05-02T01:41:53.739574Z",
+  "walk_forward_metrics": {
+    "model_mae": 0.11067744712680647,
+    "model_rmse": 0.13560265656922338,
+    "model_r2": 0.6949118714268653,
+    "accuracy_within_0_5": 1.0,
+    "train_mae": null,
+    "validation_mae": 0.11067744712680647,
+    "train_validation_gap": null
+  },
+  "baseline_metrics": {
+    "baseline_mae": 0.1017952440730281,
+    "baseline_rmse": 0.12963160504292393
+  },
+  "baseline_comparison": {
+    "baseline_mae": 0.1017952440730281,
+    "selected_mae": 0.11067744712680647,
+    "mae_delta": 0.008882203053778362
+  },
+  "overfit_flag": false,
+  "selected_reason": "All ML models were overfitted or worse than baseline; selected baseline_with_trend fallback.",
+  "rejected_models_summary": [
+    {
+      "model_name": "RandomForest",
+      "feature_set_name": "full",
+      "model_mae": 0.1324244632689013,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "RandomForest",
+      "feature_set_name": "top_k_12",
+      "model_mae": 0.1280583273842117,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "RandomForest",
+      "feature_set_name": "top_k_8",
+      "model_mae": 0.12738096832919926,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "RandomForest",
+      "feature_set_name": "lag_only",
+      "model_mae": 0.13102473813304188,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "RandomForest",
+      "feature_set_name": "no_signal_counts",
+      "model_mae": 0.1327892552726199,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "RandomForest",
+      "feature_set_name": "full",
+      "model_mae": 0.13483343326969416,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "RandomForest",
+      "feature_set_name": "top_k_12",
+      "model_mae": 0.13182907126633178,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "RandomForest",
+      "feature_set_name": "top_k_8",
+      "model_mae": 0.13160806646738374,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "RandomForest",
+      "feature_set_name": "lag_only",
+      "model_mae": 0.13627293007164012,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "RandomForest",
+      "feature_set_name": "no_signal_counts",
+      "model_mae": 0.13560750044988226,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "GradientBoosting",
+      "feature_set_name": "full",
+      "model_mae": 0.12706722117633806,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "GradientBoosting",
+      "feature_set_name": "top_k_12",
+      "model_mae": 0.12863420986918375,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "GradientBoosting",
+      "feature_set_name": "top_k_8",
+      "model_mae": 0.122588611835611,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "GradientBoosting",
+      "feature_set_name": "lag_only",
+      "model_mae": 0.1301009863451821,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "GradientBoosting",
+      "feature_set_name": "no_signal_counts",
+      "model_mae": 0.126394805988876,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "GradientBoosting",
+      "feature_set_name": "full",
+      "model_mae": 0.13024222682557807,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "GradientBoosting",
+      "feature_set_name": "top_k_12",
+      "model_mae": 0.128409607800459,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "GradientBoosting",
+      "feature_set_name": "top_k_8",
+      "model_mae": 0.12508308851265634,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "GradientBoosting",
+      "feature_set_name": "lag_only",
+      "model_mae": 0.13170642907974536,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "GradientBoosting",
+      "feature_set_name": "no_signal_counts",
+      "model_mae": 0.12008075504874681,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "feature_set_name": "full",
+      "model_mae": 0.15794952609533833,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "feature_set_name": "top_k_12",
+      "model_mae": 0.15574743835242788,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "feature_set_name": "top_k_8",
+      "model_mae": 0.156299571621492,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "feature_set_name": "lag_only",
+      "model_mae": 0.15846063742269334,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "feature_set_name": "no_signal_counts",
+      "model_mae": 0.15686060749224326,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "feature_set_name": "full",
+      "model_mae": 0.1515505420995322,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "feature_set_name": "top_k_12",
+      "model_mae": 0.1508489934193599,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "feature_set_name": "top_k_8",
+      "model_mae": 0.15271174527039696,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "feature_set_name": "lag_only",
+      "model_mae": 0.15464621288393093,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "feature_set_name": "no_signal_counts",
+      "model_mae": 0.1488511446987086,
+      "overfit_flag": true,
+      "reasons": [
+        "overfit_flag",
+        "worse_than_baseline"
+      ]
+    }
+  ],
+  "warning": "Wellness prediction prototype; not a medical diagnosis."
+}

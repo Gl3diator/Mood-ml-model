@@ -1,0 +1,3 @@
+generatedAt: 2026-05-01T23:48:41.550015Z
+weekly_rows: 68
+training_samples: 67

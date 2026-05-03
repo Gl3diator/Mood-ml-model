@@ -1,0 +1,262 @@
+{
+  "userId": "6affa2df-dda9-442d-99ee-d2a3c1e78c64",
+  "weekStart": "2026-04-13",
+  "weekEnd": "2026-04-19",
+  "entries": [
+    {
+      "entryDate": "2026-04-13T19:32:15",
+      "momentType": "EVENING",
+      "moodLevel": 4,
+      "emotions": [
+        "Happy",
+        "Proud",
+        "Motivated"
+      ],
+      "influences": [
+        "School/Work",
+        "Social media",
+        "Exercise"
+      ]
+    },
+    {
+      "entryDate": "2026-04-13T21:28:36",
+      "momentType": "DAY",
+      "moodLevel": 5,
+      "emotions": [
+        "Bored"
+      ],
+      "influences": [
+        "Poor sleep",
+        "Achievement",
+        "Exercise"
+      ]
+    },
+    {
+      "entryDate": "2026-04-14T14:16:43",
+      "momentType": "AFTERNOON",
+      "moodLevel": 4,
+      "emotions": [
+        "Inspired"
+      ],
+      "influences": [
+        "Good sleep",
+        "Achievement",
+        "Stress",
+        "Music"
+      ]
+    },
+    {
+      "entryDate": "2026-04-14T20:13:45",
+      "momentType": "EVENING",
+      "moodLevel": 4,
+      "emotions": [
+        "Inspired",
+        "Bored",
+        "Hopeful",
+        "Proud"
+      ],
+      "influences": [
+        "Deadlines",
+        "Caffeine",
+        "Good sleep",
+        "Exercise",
+        "Friends"
+      ]
+    },
+    {
+      "entryDate": "2026-04-14T21:40:18",
+      "momentType": "DAY",
+      "moodLevel": 4,
+      "emotions": [
+        "Motivated"
+      ],
+      "influences": [
+        "Poor sleep",
+        "Deadlines",
+        "School/Work",
+        "Relaxation"
+      ]
+    },
+    {
+      "entryDate": "2026-04-15T13:06:59",
+      "momentType": "AFTERNOON",
+      "moodLevel": 4,
+      "emotions": [
+        "Bored",
+        "Calm"
+      ],
+      "influences": [
+        "Poor sleep"
+      ]
+    },
+    {
+      "entryDate": "2026-04-15T18:22:42",
+      "momentType": "EVENING",
+      "moodLevel": 5,
+      "emotions": [
+        "Happy"
+      ],
+      "influences": [
+        "Exercise",
+        "Achievement",
+        "Poor sleep"
+      ]
+    },
+    {
+      "entryDate": "2026-04-15T21:43:42",
+      "momentType": "DAY",
+      "moodLevel": 4,
+      "emotions": [
+        "Content",
+        "Inspired",
+        "Confident"
+      ],
+      "influences": [
+        "School/Work",
+        "Study",
+        "Social media"
+      ]
+    },
+    {
+      "entryDate": "2026-04-16T14:04:14",
+      "momentType": "AFTERNOON",
+      "moodLevel": 5,
+      "emotions": [
+        "Grateful",
+        "Motivated",
+        "Confident"
+      ],
+      "influences": [
+        "Music",
+        "Deadlines"
+      ]
+    },
+    {
+      "entryDate": "2026-04-16T20:04:46",
+      "momentType": "EVENING",
+      "moodLevel": 4,
+      "emotions": [
+        "Inspired"
+      ],
+      "influences": [
+        "Stress",
+        "Good sleep"
+      ]
+    },
+    {
+      "entryDate": "2026-04-16T22:34:05",
+      "momentType": "DAY",
+      "moodLevel": 4,
+      "emotions": [
+        "Calm",
+        "Confident"
+      ],
+      "influences": [
+        "Good sleep",
+        "Relaxation"
+      ]
+    },
+    {
+      "entryDate": "2026-04-17T14:25:11",
+      "momentType": "AFTERNOON",
+      "moodLevel": 5,
+      "emotions": [
+        "Inspired",
+        "Calm",
+        "Hopeful",
+        "Grateful"
+      ],
+      "influences": [
+        "Study",
+        "Friends",
+        "Stress",
+        "Achievement",
+        "School/Work"
+      ]
+    },
+    {
+      "entryDate": "2026-04-17T20:46:37",
+      "momentType": "EVENING",
+      "moodLevel": 4,
+      "emotions": [
+        "Grateful"
+      ],
+      "influences": [
+        "Poor sleep",
+        "Friends",
+        "Music",
+        "Relaxation",
+        "Travel/Commute"
+      ]
+    },
+    {
+      "entryDate": "2026-04-17T21:40:58",
+      "momentType": "DAY",
+      "moodLevel": 4,
+      "emotions": [
+        "Proud"
+      ],
+      "influences": [
+        "Deadlines"
+      ]
+    },
+    {
+      "entryDate": "2026-04-18T18:12:26",
+      "momentType": "EVENING",
+      "moodLevel": 4,
+      "emotions": [
+        "Confident",
+        "Neutral"
+      ],
+      "influences": [
+        "Music",
+        "Family",
+        "Poor sleep"
+      ]
+    },
+    {
+      "entryDate": "2026-04-18T21:15:28",
+      "momentType": "DAY",
+      "moodLevel": 5,
+      "emotions": [
+        "Calm",
+        "Proud",
+        "Hopeful"
+      ],
+      "influences": [
+        "Social media",
+        "School/Work"
+      ]
+    },
+    {
+      "entryDate": "2026-04-19T20:09:24",
+      "momentType": "EVENING",
+      "moodLevel": 4,
+      "emotions": [
+        "Grateful",
+        "Happy"
+      ],
+      "influences": [
+        "Achievement"
+      ]
+    },
+    {
+      "entryDate": "2026-04-19T21:23:49",
+      "momentType": "DAY",
+      "moodLevel": 4,
+      "emotions": [
+        "Confident",
+        "Hopeful",
+        "Inspired",
+        "Proud"
+      ],
+      "influences": [
+        "Social media",
+        "Caffeine",
+        "Friends",
+        "Weather",
+        "Relaxation"
+      ]
+    }
+  ]
+}

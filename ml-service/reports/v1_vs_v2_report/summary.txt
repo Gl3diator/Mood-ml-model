@@ -1,0 +1,15 @@
+generatedAt: 2026-05-02T00:04:18.470308+00:00
+baseDataset: /home/gl3diator/Documents/Mood-ml-model/datasets/serinity_mood_ml_daily_dataset.csv
+baseWeeklyRows: 16
+baseTrainingSamples: 15
+baseMAE: 0.4159080575607429
+baseRMSE: 0.5508955137772411
+baseR2: 0.10037427154323597
+baseAccuracyWithinHalfPoint: 0.6666666666666666
+compareDataset: /home/gl3diator/Documents/Mood-ml-model/serinity_ml_dataset_v2/serinity_mood_ml_daily_dataset_v2.csv
+compareWeeklyRows: 68
+compareTrainingSamples: 67
+compareMAE: 0.12823527727848807
+compareRMSE: 0.1593130578958867
+compareR2: 0.5789187511024476
+compareAccuracyWithinHalfPoint: 1.0

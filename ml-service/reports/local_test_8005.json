@@ -1,0 +1,21 @@
+{
+  "tested_at": "2026-05-03T17:21:51Z",
+  "port": 8005,
+  "health": {
+    "status": "ok",
+    "model": "loaded",
+    "mode": "baseline_with_trend",
+    "dataset": "available"
+  },
+  "prediction_sample": {
+    "success": true,
+    "model": "serinity-v5-baseline-with-trend",
+    "inputEntries": 3,
+    "predictedNextWeekScore": 3.5,
+    "nextWeekAverage": 3.5,
+    "trend": "stable",
+    "confidence": 66,
+    "label": "stable"
+  },
+  "note": "Tested by launching the FastAPI app with Uvicorn on 127.0.0.1:8005 inside this environment."
+}

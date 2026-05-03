@@ -1,0 +1,2 @@
+xgboost: params={'max_depth': 3, 'learning_rate': 0.05, 'subsample': 0.7, 'colsample_bytree': 1.0}, cv_mae=0.13538895296276574, wf={'mae': 0.11908289470773384, 'rmse': 0.15126713060760244, 'r2': 0.6203771960011224, 'acc': 1.0, 'n': 61}, import_error=None
+lightgbm: params={'n_estimators': 200, 'learning_rate': 0.03, 'max_depth': 3, 'num_leaves': 7, 'min_child_samples': 5, 'subsample': 0.7, 'colsample_bytree': 1.0}, cv_mae=0.13577472918136996, wf={'mae': 0.12031043944302637, 'rmse': 0.1507292569524229, 'r2': 0.6230721116500504, 'acc': 1.0, 'n': 61}, import_error=None
